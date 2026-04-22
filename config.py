@@ -1,0 +1,2 @@
+SQLALCHEMY_DATABASE_URI = 'sqlite:///leave_management.db'
+SQLALCHEMY_TRACK_MODIFICATIONS = False
